@@ -7,6 +7,11 @@ Group:		System/Configuration/Other
 URL:		https://quotatool.ekenberg.se/
 Source0:	http://quotatool.ekenberg.se/%{name}-%{version}.tar.gz
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 Quotatool is a utility to set filesystem quotas from the commandline. Most
 quota-utilities are interactive, requiring manual intervention from the user.
